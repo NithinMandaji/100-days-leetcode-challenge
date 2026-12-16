@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T15:17:20.093Z",
+  "updatedAt": "2026-12-16T15:35:47.351Z",
   "problems": [
     {
       "frontendId": "1",
@@ -24,6 +24,26 @@
           "path": "LeetCode/0001-two-sum/0001-two-sum.java",
           "sha": "ea979cb8efdb3bae08ef799c9393e950de025c5cb74a3abf983a2b970d8845a2",
           "lastSyncedAt": "2026-12-16T15:17:20.093Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1051",
+      "title": "Height Checker",
+      "slug": "height-checker",
+      "problemName": "1051-height-checker",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/height-checker/",
+      "folderPath": "LeetCode/1051-height-checker/",
+      "readmePath": "LeetCode/1051-height-checker/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1051-height-checker.java",
+          "path": "LeetCode/1051-height-checker/1051-height-checker.java",
+          "sha": "20c85a73386f2226e1f03c13cf67477831f64f0fbce88d721dcb932ffd527cbd",
+          "lastSyncedAt": "2026-12-16T15:35:47.351Z"
         }
       ]
     }
