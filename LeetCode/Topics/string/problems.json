@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "string",
+    "name": "String",
+    "tagId": "10"
+  },
+  "updatedAt": "2026-12-17T19:36:06.740Z",
+  "problems": [
+    {
+      "frontendId": "1903",
+      "title": "Largest Odd Number in String",
+      "slug": "largest-odd-number-in-string",
+      "problemName": "1903-largest-odd-number-in-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/largest-odd-number-in-string/",
+      "folderPath": "LeetCode/1903-largest-odd-number-in-string/",
+      "readmePath": "LeetCode/1903-largest-odd-number-in-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1903-largest-odd-number-in-string.java",
+          "path": "LeetCode/1903-largest-odd-number-in-string/1903-largest-odd-number-in-string.java",
+          "sha": "7db18ff06a147c0a4eefe681b4f6f92380dfc6140c969325155ceb2e304a7ed8",
+          "lastSyncedAt": "2026-12-17T19:36:06.740Z"
+        }
+      ]
+    }
+  ]
+}
