@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-17T16:49:36.048Z",
+  "updatedAt": "2026-12-17T16:59:01.868Z",
   "problems": [
     {
       "frontendId": "7",
@@ -64,6 +64,26 @@
           "path": "LeetCode/0342-power-of-four/0342-power-of-four.java",
           "sha": "48460bfef2f6910b0ce9c0c7a6f83aaea7d29980ad24cf73622dae8b24855957",
           "lastSyncedAt": "2026-12-16T15:17:34.818Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "507",
+      "title": "Perfect Number",
+      "slug": "perfect-number",
+      "problemName": "0507-perfect-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/perfect-number/",
+      "folderPath": "LeetCode/0507-perfect-number/",
+      "readmePath": "LeetCode/0507-perfect-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0507-perfect-number.java",
+          "path": "LeetCode/0507-perfect-number/0507-perfect-number.java",
+          "sha": "28c54fe23b1bfbb7a00c4da78996fdd9020dd8f630235580bb53d7eeab1cd448",
+          "lastSyncedAt": "2026-12-17T16:59:01.868Z"
         }
       ]
     }
