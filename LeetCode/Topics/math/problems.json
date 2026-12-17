@@ -5,8 +5,28 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-16T15:17:34.818Z",
+  "updatedAt": "2026-12-17T16:49:36.048Z",
   "problems": [
+    {
+      "frontendId": "7",
+      "title": "Reverse Integer",
+      "slug": "reverse-integer",
+      "problemName": "0007-reverse-integer",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-integer/",
+      "folderPath": "LeetCode/0007-reverse-integer/",
+      "readmePath": "LeetCode/0007-reverse-integer/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0007-reverse-integer.java",
+          "path": "LeetCode/0007-reverse-integer/0007-reverse-integer.java",
+          "sha": "189caad5c31968868607c94c37dba9320cf132228af44457b9cb80a9f9708747",
+          "lastSyncedAt": "2026-12-17T16:49:36.048Z"
+        }
+      ]
+    },
     {
       "frontendId": "326",
       "title": "Power of Three",
