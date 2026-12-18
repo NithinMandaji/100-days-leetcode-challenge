@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T17:19:30.456Z",
+  "updatedAt": "2026-12-18T10:13:31.956Z",
   "problems": [
     {
       "frontendId": "1",
@@ -64,6 +64,26 @@
           "path": "LeetCode/1051-height-checker/1051-height-checker.java",
           "sha": "20c85a73386f2226e1f03c13cf67477831f64f0fbce88d721dcb932ffd527cbd",
           "lastSyncedAt": "2026-12-16T15:35:47.351Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2149",
+      "title": "Rearrange Array Elements by Sign",
+      "slug": "rearrange-array-elements-by-sign",
+      "problemName": "2149-rearrange-array-elements-by-sign",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rearrange-array-elements-by-sign/",
+      "folderPath": "LeetCode/2149-rearrange-array-elements-by-sign/",
+      "readmePath": "LeetCode/2149-rearrange-array-elements-by-sign/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2149-rearrange-array-elements-by-sign.java",
+          "path": "LeetCode/2149-rearrange-array-elements-by-sign/2149-rearrange-array-elements-by-sign.java",
+          "sha": "c7e9edd71bf5a0e79dde3f2ed3515bdd907d0c41b811eb5302b1eb29415c3707",
+          "lastSyncedAt": "2026-12-18T10:13:31.956Z"
         }
       ]
     }
