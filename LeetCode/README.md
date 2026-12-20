@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 12 | 8 | 4 | 0 |
+| 13 | 9 | 4 | 0 |
 
 ## Activity
 
@@ -19,17 +19,17 @@ Contains topicwise list of solved problems.
 | 2026-12-16 | 2 |
 | 2026-12-17 | 3 |
 | 2026-12-18 | 3 |
-| 2026-12-20 | 3 |
+| 2026-12-20 | 4 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Math | 6 | 50% |
-| Array | 5 | 42% |
-| String | 3 | 25% |
-| Hash Table | 2 | 17% |
-| Recursion | 2 | 17% |
+| Array | 6 | 46% |
+| Math | 6 | 46% |
+| String | 3 | 23% |
+| Hash Table | 2 | 15% |
+| Recursion | 2 | 15% |
 | Bubble Sort | 1 | 8% |
 | Counting Sort | 1 | 8% |
 | Dynamic Programming | 1 | 8% |
@@ -40,7 +40,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 5 |
+| [Array](Topics/array/) | 6 |
 | [bit-manipulation](Topics/bit-manipulation/) | 0 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Counting Sort](Topics/counting-sort/) | 1 |
