@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-20T07:10:40.454Z",
+  "updatedAt": "2026-12-20T17:51:33.204Z",
   "problems": [
     {
       "frontendId": "1",
@@ -64,6 +64,26 @@
           "path": "LeetCode/1051-height-checker/1051-height-checker.java",
           "sha": "20c85a73386f2226e1f03c13cf67477831f64f0fbce88d721dcb932ffd527cbd",
           "lastSyncedAt": "2026-12-16T15:35:47.351Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1752",
+      "title": "Check if Array Is Sorted and Rotated",
+      "slug": "check-if-array-is-sorted-and-rotated",
+      "problemName": "1752-check-if-array-is-sorted-and-rotated",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-array-is-sorted-and-rotated/",
+      "folderPath": "LeetCode/1752-check-if-array-is-sorted-and-rotated/",
+      "readmePath": "LeetCode/1752-check-if-array-is-sorted-and-rotated/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1752-check-if-array-is-sorted-and-rotated.java",
+          "path": "LeetCode/1752-check-if-array-is-sorted-and-rotated/1752-check-if-array-is-sorted-and-rotated.java",
+          "sha": "02b84b4f7161a9c88deeaa9b1d0d4cf11049953451075738ff7cf916cb10bc06",
+          "lastSyncedAt": "2026-12-20T17:51:33.204Z"
         }
       ]
     },
