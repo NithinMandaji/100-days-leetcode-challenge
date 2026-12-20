@@ -5,13 +5,13 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 9 | 6 | 3 | 0 |
+| 10 | 6 | 4 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 4 days | 4 days | 4 |
+| 1 days | 4 days | 5 |
 
 | Date | Problems |
 | --- | ---: |
@@ -19,27 +19,28 @@ Contains topicwise list of solved problems.
 | 2026-12-16 | 2 |
 | 2026-12-17 | 3 |
 | 2026-12-18 | 3 |
+| 2026-12-20 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Math | 6 | 67% |
-| Array | 4 | 44% |
-| Recursion | 2 | 22% |
-| Bubble Sort | 1 | 11% |
-| Counting Sort | 1 | 11% |
-| Dynamic Programming | 1 | 11% |
-| Enumeration | 1 | 11% |
-| Greedy | 1 | 11% |
-| Hash Table | 1 | 11% |
-| Memoization | 1 | 11% |
+| Math | 6 | 60% |
+| Array | 5 | 50% |
+| Recursion | 2 | 20% |
+| Bubble Sort | 1 | 10% |
+| Counting Sort | 1 | 10% |
+| Dynamic Programming | 1 | 10% |
+| Enumeration | 1 | 10% |
+| Greedy | 1 | 10% |
+| Hash Table | 1 | 10% |
+| Memoization | 1 | 10% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 4 |
+| [Array](Topics/array/) | 5 |
 | [bit-manipulation](Topics/bit-manipulation/) | 0 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Counting Sort](Topics/counting-sort/) | 1 |
@@ -49,6 +50,7 @@ Contains topicwise list of solved problems.
 | [Hash Table](Topics/hash-table/) | 1 |
 | [Math](Topics/math/) | 7 |
 | [Memoization](Topics/memoization/) | 1 |
+| [Monotonic Stack](Topics/monotonic-stack/) | 1 |
 | [Number Theory](Topics/number-theory/) | 1 |
 | [Primality Test](Topics/primality-test/) | 1 |
 | [Prime Number Sieve](Topics/prime-number-sieve/) | 1 |
@@ -56,6 +58,7 @@ Contains topicwise list of solved problems.
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
 | [Simulation](Topics/simulation/) | 1 |
 | [Sorting](Topics/sorting/) | 1 |
+| [Stack](Topics/stack/) | 1 |
 | [String](Topics/string/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 1 |
 <!---LeetHub Summary End-->
