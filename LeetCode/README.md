@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 10 | 6 | 4 | 0 |
+| 12 | 8 | 4 | 0 |
 
 ## Activity
 
@@ -19,22 +19,22 @@ Contains topicwise list of solved problems.
 | 2026-12-16 | 2 |
 | 2026-12-17 | 3 |
 | 2026-12-18 | 3 |
-| 2026-12-20 | 1 |
+| 2026-12-20 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Math | 6 | 60% |
-| Array | 5 | 50% |
-| Recursion | 2 | 20% |
-| Bubble Sort | 1 | 10% |
-| Counting Sort | 1 | 10% |
-| Dynamic Programming | 1 | 10% |
-| Enumeration | 1 | 10% |
-| Greedy | 1 | 10% |
-| Hash Table | 1 | 10% |
-| Memoization | 1 | 10% |
+| Math | 6 | 50% |
+| Array | 5 | 42% |
+| String | 3 | 25% |
+| Hash Table | 2 | 17% |
+| Recursion | 2 | 17% |
+| Bubble Sort | 1 | 8% |
+| Counting Sort | 1 | 8% |
+| Dynamic Programming | 1 | 8% |
+| Enumeration | 1 | 8% |
+| Greedy | 1 | 8% |
 
 ## Topics
 
@@ -47,7 +47,7 @@ Contains topicwise list of solved problems.
 | [Dynamic Programming](Topics/dynamic-programming/) | 1 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Greedy](Topics/greedy/) | 1 |
-| [Hash Table](Topics/hash-table/) | 1 |
+| [Hash Table](Topics/hash-table/) | 2 |
 | [Math](Topics/math/) | 7 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
@@ -59,6 +59,7 @@ Contains topicwise list of solved problems.
 | [Simulation](Topics/simulation/) | 1 |
 | [Sorting](Topics/sorting/) | 1 |
 | [Stack](Topics/stack/) | 1 |
-| [String](Topics/string/) | 1 |
+| [String](Topics/string/) | 2 |
+| [String Matching](Topics/string-matching/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 1 |
 <!---LeetHub Summary End-->
