@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-21T14:32:08.841Z",
+  "updatedAt": "2026-12-21T14:54:34.496Z",
   "problems": [
     {
       "frontendId": "290",
@@ -24,6 +24,26 @@
           "path": "LeetCode/0290-word-pattern/0290-word-pattern.java",
           "sha": "e886ec662892a631d5773e007825e4f5586ba2eb3b97ee3e8340c40e709002f1",
           "lastSyncedAt": "2026-12-21T14:07:18.216Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "387",
+      "title": "First Unique Character in a String",
+      "slug": "first-unique-character-in-a-string",
+      "problemName": "0387-first-unique-character-in-a-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/first-unique-character-in-a-string/",
+      "folderPath": "LeetCode/0387-first-unique-character-in-a-string/",
+      "readmePath": "LeetCode/0387-first-unique-character-in-a-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0387-first-unique-character-in-a-string.java",
+          "path": "LeetCode/0387-first-unique-character-in-a-string/0387-first-unique-character-in-a-string.java",
+          "sha": "b02a00a29002505f3d82d82e1852b97d995ee4ab5becc87e8218753d5e3f7458",
+          "lastSyncedAt": "2026-12-21T14:54:34.496Z"
         }
       ]
     },
