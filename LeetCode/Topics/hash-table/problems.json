@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-20T09:36:50.011Z",
+  "updatedAt": "2026-12-21T13:19:42.913Z",
   "problems": [
     {
       "frontendId": "1",
@@ -44,6 +44,26 @@
           "path": "LeetCode/0205-isomorphic-strings/0205-isomorphic-strings.java",
           "sha": "a195fa4f5757367af928e282989f952a53db939104744b2f014cf7a7d9e9592d",
           "lastSyncedAt": "2026-12-20T09:36:50.011Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "448",
+      "title": "Find All Numbers Disappeared in an Array",
+      "slug": "find-all-numbers-disappeared-in-an-array",
+      "problemName": "0448-find-all-numbers-disappeared-in-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/",
+      "folderPath": "LeetCode/0448-find-all-numbers-disappeared-in-an-array/",
+      "readmePath": "LeetCode/0448-find-all-numbers-disappeared-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0448-find-all-numbers-disappeared-in-an-array.java",
+          "path": "LeetCode/0448-find-all-numbers-disappeared-in-an-array/0448-find-all-numbers-disappeared-in-an-array.java",
+          "sha": "08a7f61547897deb5a4c3bbc885edc0f44c783a62463cc2d24b27dcc6e6371bd",
+          "lastSyncedAt": "2026-12-21T13:19:42.913Z"
         }
       ]
     }
