@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 16 | 12 | 4 | 0 |
+| 17 | 13 | 4 | 0 |
 
 ## Activity
 
@@ -20,22 +20,22 @@ Contains topicwise list of solved problems.
 | 2026-12-17 | 3 |
 | 2026-12-18 | 3 |
 | 2026-12-20 | 4 |
-| 2026-12-21 | 3 |
+| 2026-12-21 | 4 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 7 | 44% |
-| Math | 6 | 38% |
-| Hash Table | 4 | 25% |
-| String | 4 | 25% |
-| Recursion | 2 | 13% |
+| Array | 7 | 41% |
+| Math | 6 | 35% |
+| Hash Table | 5 | 29% |
+| String | 5 | 29% |
+| Recursion | 2 | 12% |
+| Sorting | 2 | 12% |
 | Binary Search | 1 | 6% |
+| Bit Manipulation | 1 | 6% |
 | Bubble Sort | 1 | 6% |
 | Counting Sort | 1 | 6% |
-| Dynamic Programming | 1 | 6% |
-| Enumeration | 1 | 6% |
 
 ## Topics
 
@@ -43,13 +43,13 @@ Contains topicwise list of solved problems.
 | --- | ---: |
 | [Array](Topics/array/) | 7 |
 | [Binary Search](Topics/binary-search/) | 1 |
-| [bit-manipulation](Topics/bit-manipulation/) | 0 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 1 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Counting Sort](Topics/counting-sort/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 1 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Greedy](Topics/greedy/) | 1 |
-| [Hash Table](Topics/hash-table/) | 4 |
+| [Hash Table](Topics/hash-table/) | 5 |
 | [Interactive](Topics/interactive/) | 1 |
 | [Math](Topics/math/) | 7 |
 | [Memoization](Topics/memoization/) | 1 |
@@ -60,9 +60,9 @@ Contains topicwise list of solved problems.
 | [Recursion](Topics/recursion/) | 2 |
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
 | [Simulation](Topics/simulation/) | 1 |
-| [Sorting](Topics/sorting/) | 1 |
+| [Sorting](Topics/sorting/) | 2 |
 | [Stack](Topics/stack/) | 1 |
-| [String](Topics/string/) | 3 |
+| [String](Topics/string/) | 4 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 1 |
 <!---LeetHub Summary End-->
