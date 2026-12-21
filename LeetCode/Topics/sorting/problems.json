@@ -5,8 +5,28 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-16T15:35:47.351Z",
+  "updatedAt": "2026-12-21T14:32:08.841Z",
   "problems": [
+    {
+      "frontendId": "389",
+      "title": "Find the Difference",
+      "slug": "find-the-difference",
+      "problemName": "0389-find-the-difference",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-difference/",
+      "folderPath": "LeetCode/0389-find-the-difference/",
+      "readmePath": "LeetCode/0389-find-the-difference/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0389-find-the-difference.java",
+          "path": "LeetCode/0389-find-the-difference/0389-find-the-difference.java",
+          "sha": "562e3418f19c02236b3fd608b7da53950906934a39daab7b75811cf332824e12",
+          "lastSyncedAt": "2026-12-21T14:32:08.841Z"
+        }
+      ]
+    },
     {
       "frontendId": "1051",
       "title": "Height Checker",
