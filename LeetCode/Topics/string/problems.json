@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-20T14:04:05.169Z",
+  "updatedAt": "2026-12-21T14:07:18.216Z",
   "problems": [
+    {
+      "frontendId": "290",
+      "title": "Word Pattern",
+      "slug": "word-pattern",
+      "problemName": "0290-word-pattern",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/word-pattern/",
+      "folderPath": "LeetCode/0290-word-pattern/",
+      "readmePath": "LeetCode/0290-word-pattern/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0290-word-pattern.java",
+          "path": "LeetCode/0290-word-pattern/0290-word-pattern.java",
+          "sha": "e886ec662892a631d5773e007825e4f5586ba2eb3b97ee3e8340c40e709002f1",
+          "lastSyncedAt": "2026-12-21T14:07:18.216Z"
+        }
+      ]
+    },
     {
       "frontendId": "796",
       "title": "Rotate String",
