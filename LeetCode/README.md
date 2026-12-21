@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 17 | 13 | 4 | 0 |
+| 18 | 14 | 4 | 0 |
 
 ## Activity
 
@@ -20,22 +20,22 @@ Contains topicwise list of solved problems.
 | 2026-12-17 | 3 |
 | 2026-12-18 | 3 |
 | 2026-12-20 | 4 |
-| 2026-12-21 | 4 |
+| 2026-12-21 | 5 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 7 | 41% |
-| Math | 6 | 35% |
-| Hash Table | 5 | 29% |
-| String | 5 | 29% |
-| Recursion | 2 | 12% |
-| Sorting | 2 | 12% |
+| Array | 7 | 39% |
+| Hash Table | 6 | 33% |
+| Math | 6 | 33% |
+| String | 6 | 33% |
+| Recursion | 2 | 11% |
+| Sorting | 2 | 11% |
 | Binary Search | 1 | 6% |
 | Bit Manipulation | 1 | 6% |
 | Bubble Sort | 1 | 6% |
-| Counting Sort | 1 | 6% |
+| Counting | 1 | 6% |
 
 ## Topics
 
@@ -45,11 +45,12 @@ Contains topicwise list of solved problems.
 | [Binary Search](Topics/binary-search/) | 1 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
+| [Counting](Topics/counting/) | 1 |
 | [Counting Sort](Topics/counting-sort/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 1 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Greedy](Topics/greedy/) | 1 |
-| [Hash Table](Topics/hash-table/) | 5 |
+| [Hash Table](Topics/hash-table/) | 6 |
 | [Interactive](Topics/interactive/) | 1 |
 | [Math](Topics/math/) | 7 |
 | [Memoization](Topics/memoization/) | 1 |
@@ -57,12 +58,13 @@ Contains topicwise list of solved problems.
 | [Number Theory](Topics/number-theory/) | 1 |
 | [Primality Test](Topics/primality-test/) | 1 |
 | [Prime Number Sieve](Topics/prime-number-sieve/) | 1 |
+| [Queue](Topics/queue/) | 1 |
 | [Recursion](Topics/recursion/) | 2 |
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
 | [Simulation](Topics/simulation/) | 1 |
 | [Sorting](Topics/sorting/) | 2 |
 | [Stack](Topics/stack/) | 1 |
-| [String](Topics/string/) | 4 |
+| [String](Topics/string/) | 5 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 1 |
 <!---LeetHub Summary End-->
