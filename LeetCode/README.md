@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 14 | 10 | 4 | 0 |
+| 15 | 11 | 4 | 0 |
 
 ## Activity
 
@@ -20,28 +20,29 @@ Contains topicwise list of solved problems.
 | 2026-12-17 | 3 |
 | 2026-12-18 | 3 |
 | 2026-12-20 | 4 |
-| 2026-12-21 | 1 |
+| 2026-12-21 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 7 | 50% |
-| Math | 6 | 43% |
-| Hash Table | 3 | 21% |
-| String | 3 | 21% |
-| Recursion | 2 | 14% |
+| Array | 7 | 47% |
+| Math | 6 | 40% |
+| Hash Table | 3 | 20% |
+| String | 3 | 20% |
+| Recursion | 2 | 13% |
+| Binary Search | 1 | 7% |
 | Bubble Sort | 1 | 7% |
 | Counting Sort | 1 | 7% |
 | Dynamic Programming | 1 | 7% |
 | Enumeration | 1 | 7% |
-| Greedy | 1 | 7% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
 | [Array](Topics/array/) | 7 |
+| [Binary Search](Topics/binary-search/) | 1 |
 | [bit-manipulation](Topics/bit-manipulation/) | 0 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Counting Sort](Topics/counting-sort/) | 1 |
@@ -49,6 +50,7 @@ Contains topicwise list of solved problems.
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Greedy](Topics/greedy/) | 1 |
 | [Hash Table](Topics/hash-table/) | 3 |
+| [Interactive](Topics/interactive/) | 1 |
 | [Math](Topics/math/) | 7 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
