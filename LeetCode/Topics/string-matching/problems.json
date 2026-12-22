@@ -5,7 +5,7 @@
     "name": "String Matching",
     "tagId": "61052"
   },
-  "updatedAt": "2026-12-20T14:02:31.425Z",
+  "updatedAt": "2026-12-22T12:32:57.799Z",
   "problems": [
     {
       "frontendId": "796",
@@ -24,6 +24,26 @@
           "path": "LeetCode/0796-rotate-string/0796-rotate-string.java",
           "sha": "91e7b7eead71b495d59cf8129a4cfd5aae303fb684b1bf3fef299e63798394b9",
           "lastSyncedAt": "2026-12-20T14:02:31.425Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1408",
+      "title": "String Matching in an Array",
+      "slug": "string-matching-in-an-array",
+      "problemName": "1408-string-matching-in-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/string-matching-in-an-array/",
+      "folderPath": "LeetCode/1408-string-matching-in-an-array/",
+      "readmePath": "LeetCode/1408-string-matching-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1408-string-matching-in-an-array.java",
+          "path": "LeetCode/1408-string-matching-in-an-array/1408-string-matching-in-an-array.java",
+          "sha": "f4f5fba3db3b4d0cbc5b4483133f199fee826792a3a9eb51d1001b4bd3580d92",
+          "lastSyncedAt": "2026-12-22T12:32:57.799Z"
         }
       ]
     }
