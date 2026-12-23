@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "boyer-moore-majority-vote-algorithm",
+    "name": "Boyer–Moore Majority Vote Algorithm",
+    "tagId": "122032"
+  },
+  "updatedAt": "2026-12-23T17:27:12.470Z",
+  "problems": [
+    {
+      "frontendId": "169",
+      "title": "Majority Element",
+      "slug": "majority-element",
+      "problemName": "0169-majority-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/majority-element/",
+      "folderPath": "LeetCode/0169-majority-element/",
+      "readmePath": "LeetCode/0169-majority-element/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0169-majority-element.java",
+          "path": "LeetCode/0169-majority-element/0169-majority-element.java",
+          "sha": "ee4c67f875a3163095a54dc872f1bae7dcc0f26be31f4e6e31f9a66292266c76",
+          "lastSyncedAt": "2026-12-23T17:27:12.470Z"
+        }
+      ]
+    }
+  ]
+}
