@@ -5,8 +5,28 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-18T08:51:47.818Z",
+  "updatedAt": "2026-12-24T14:24:42.500Z",
   "problems": [
+    {
+      "frontendId": "50",
+      "title": "Pow(x, n)",
+      "slug": "powx-n",
+      "problemName": "0050-powx-n",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/powx-n/",
+      "folderPath": "LeetCode/0050-powx-n/",
+      "readmePath": "LeetCode/0050-powx-n/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0050-powx-n.java",
+          "path": "LeetCode/0050-powx-n/0050-powx-n.java",
+          "sha": "0a6c829289090ed638610b0f382ca9d132c2e16962235d6332027225d0cf802a",
+          "lastSyncedAt": "2026-12-24T14:24:42.500Z"
+        }
+      ]
+    },
     {
       "frontendId": "326",
       "title": "Power of Three",
