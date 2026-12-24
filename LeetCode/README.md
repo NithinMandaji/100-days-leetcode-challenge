@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 24 | 20 | 4 | 0 |
+| 25 | 20 | 5 | 0 |
 
 ## Activity
 
@@ -23,21 +23,21 @@ Contains topicwise list of solved problems.
 | 2026-12-21 | 6 |
 | 2026-12-22 | 3 |
 | 2026-12-23 | 1 |
-| 2026-12-24 | 1 |
+| 2026-12-24 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| String | 10 | 42% |
-| Array | 9 | 38% |
-| Hash Table | 8 | 33% |
-| Math | 6 | 25% |
-| Sorting | 3 | 13% |
-| Two Pointers | 3 | 13% |
+| String | 10 | 40% |
+| Array | 9 | 36% |
+| Hash Table | 8 | 32% |
+| Math | 7 | 28% |
+| Recursion | 3 | 12% |
+| Sorting | 3 | 12% |
+| Two Pointers | 3 | 12% |
 | Bit Manipulation | 2 | 8% |
 | Counting | 2 | 8% |
-| Recursion | 2 | 8% |
 | String Matching | 2 | 8% |
 
 ## Topics
@@ -57,14 +57,14 @@ Contains topicwise list of solved problems.
 | [Greedy](Topics/greedy/) | 1 |
 | [Hash Table](Topics/hash-table/) | 9 |
 | [Interactive](Topics/interactive/) | 1 |
-| [Math](Topics/math/) | 7 |
+| [Math](Topics/math/) | 8 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
 | [Number Theory](Topics/number-theory/) | 1 |
 | [Primality Test](Topics/primality-test/) | 1 |
 | [Prime Number Sieve](Topics/prime-number-sieve/) | 1 |
 | [Queue](Topics/queue/) | 1 |
-| [Recursion](Topics/recursion/) | 2 |
+| [Recursion](Topics/recursion/) | 3 |
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
 | [Simulation](Topics/simulation/) | 1 |
 | [Sorting](Topics/sorting/) | 3 |
