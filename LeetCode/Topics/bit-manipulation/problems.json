@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-24T10:52:43.224Z",
+  "updatedAt": "2026-12-25T14:39:17.951Z",
   "problems": [
     {
       "frontendId": "389",
@@ -24,6 +24,26 @@
           "path": "LeetCode/0389-find-the-difference/0389-find-the-difference.java",
           "sha": "562e3418f19c02236b3fd608b7da53950906934a39daab7b75811cf332824e12",
           "lastSyncedAt": "2026-12-21T14:32:08.841Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "476",
+      "title": "Number Complement",
+      "slug": "number-complement",
+      "problemName": "0476-number-complement",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-complement/",
+      "folderPath": "LeetCode/0476-number-complement/",
+      "readmePath": "LeetCode/0476-number-complement/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0476-number-complement.java",
+          "path": "LeetCode/0476-number-complement/0476-number-complement.java",
+          "sha": "e0628991e04b59e951722f7912bcd3e0be24b33298b491cc614cb633427acee2",
+          "lastSyncedAt": "2026-12-25T14:39:17.951Z"
         }
       ]
     },
