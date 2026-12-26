@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-22T12:32:57.799Z",
+  "updatedAt": "2026-12-26T05:26:35.543Z",
   "problems": [
+    {
+      "frontendId": "67",
+      "title": "Add Binary",
+      "slug": "add-binary",
+      "problemName": "0067-add-binary",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/add-binary/",
+      "folderPath": "LeetCode/0067-add-binary/",
+      "readmePath": "LeetCode/0067-add-binary/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0067-add-binary.java",
+          "path": "LeetCode/0067-add-binary/0067-add-binary.java",
+          "sha": "b62345b64664bdd122d456d36317f9826fe8830dec4e18af0b502e9117ff970d",
+          "lastSyncedAt": "2026-12-26T05:26:35.543Z"
+        }
+      ]
+    },
     {
       "frontendId": "290",
       "title": "Word Pattern",
