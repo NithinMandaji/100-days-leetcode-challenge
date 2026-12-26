@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 28 | 22 | 6 | 0 |
+| 29 | 23 | 6 | 0 |
 
 ## Activity
 
@@ -25,28 +25,28 @@ Contains topicwise list of solved problems.
 | 2026-12-23 | 1 |
 | 2026-12-24 | 2 |
 | 2026-12-25 | 2 |
-| 2026-12-26 | 1 |
+| 2026-12-26 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| String | 11 | 39% |
-| Array | 9 | 32% |
-| Hash Table | 8 | 29% |
-| Math | 8 | 29% |
-| Bit Manipulation | 5 | 18% |
-| Recursion | 3 | 11% |
-| Sorting | 3 | 11% |
-| Two Pointers | 3 | 11% |
+| String | 11 | 38% |
+| Array | 10 | 34% |
+| Hash Table | 9 | 31% |
+| Math | 8 | 28% |
+| Bit Manipulation | 5 | 17% |
+| Sorting | 4 | 14% |
+| Recursion | 3 | 10% |
+| Simulation | 3 | 10% |
+| Two Pointers | 3 | 10% |
 | Counting | 2 | 7% |
-| Divide and Conquer | 2 | 7% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 10 |
+| [Array](Topics/array/) | 11 |
 | [Binary Search](Topics/binary-search/) | 1 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 5 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
@@ -57,7 +57,7 @@ Contains topicwise list of solved problems.
 | [Dynamic Programming](Topics/dynamic-programming/) | 1 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Greedy](Topics/greedy/) | 1 |
-| [Hash Table](Topics/hash-table/) | 9 |
+| [Hash Table](Topics/hash-table/) | 10 |
 | [Interactive](Topics/interactive/) | 1 |
 | [Math](Topics/math/) | 9 |
 | [Memoization](Topics/memoization/) | 1 |
@@ -68,8 +68,8 @@ Contains topicwise list of solved problems.
 | [Queue](Topics/queue/) | 1 |
 | [Recursion](Topics/recursion/) | 3 |
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
-| [Simulation](Topics/simulation/) | 2 |
-| [Sorting](Topics/sorting/) | 3 |
+| [Simulation](Topics/simulation/) | 3 |
+| [Sorting](Topics/sorting/) | 4 |
 | [Stack](Topics/stack/) | 1 |
 | [String](Topics/string/) | 10 |
 | [String Matching](Topics/string-matching/) | 2 |
