@@ -5,7 +5,7 @@
     "name": "Number Theory",
     "tagId": "61067"
   },
-  "updatedAt": "2026-12-17T17:19:30.456Z",
+  "updatedAt": "2026-12-26T14:02:02.636Z",
   "problems": [
     {
       "frontendId": "204",
@@ -24,6 +24,26 @@
           "path": "LeetCode/0204-count-primes/0204-count-primes.java",
           "sha": "2572c896df06bc6aab83ae465f85c978d630e1badf52ccb484f0306b9ba047db",
           "lastSyncedAt": "2026-12-17T17:19:30.456Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1979",
+      "title": "Find Greatest Common Divisor of Array",
+      "slug": "find-greatest-common-divisor-of-array",
+      "problemName": "1979-find-greatest-common-divisor-of-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-greatest-common-divisor-of-array/",
+      "folderPath": "LeetCode/1979-find-greatest-common-divisor-of-array/",
+      "readmePath": "LeetCode/1979-find-greatest-common-divisor-of-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1979-find-greatest-common-divisor-of-array.java",
+          "path": "LeetCode/1979-find-greatest-common-divisor-of-array/1979-find-greatest-common-divisor-of-array.java",
+          "sha": "f1d1d27782597afbe37786e96c7f49f40bec971ba40c712153fe9a48767df9e8",
+          "lastSyncedAt": "2026-12-26T14:02:02.636Z"
         }
       ]
     }
