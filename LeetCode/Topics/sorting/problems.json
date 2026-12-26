@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-23T17:27:12.470Z",
+  "updatedAt": "2026-12-26T08:57:43.032Z",
   "problems": [
     {
       "frontendId": "169",
@@ -64,6 +64,26 @@
           "path": "LeetCode/1051-height-checker/1051-height-checker.java",
           "sha": "20c85a73386f2226e1f03c13cf67477831f64f0fbce88d721dcb932ffd527cbd",
           "lastSyncedAt": "2026-12-16T15:35:47.351Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3842",
+      "title": "Toggle Light Bulbs",
+      "slug": "toggle-light-bulbs",
+      "problemName": "3842-toggle-light-bulbs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/toggle-light-bulbs/",
+      "folderPath": "LeetCode/3842-toggle-light-bulbs/",
+      "readmePath": "LeetCode/3842-toggle-light-bulbs/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3842-toggle-light-bulbs.java",
+          "path": "LeetCode/3842-toggle-light-bulbs/3842-toggle-light-bulbs.java",
+          "sha": "ab956004f99931b64d4bc34bd170f76e93523977f1aefab754eb3439f8761a07",
+          "lastSyncedAt": "2026-12-26T08:57:43.032Z"
         }
       ]
     }
