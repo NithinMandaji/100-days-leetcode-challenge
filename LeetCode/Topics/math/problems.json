@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-26T14:02:02.636Z",
+  "updatedAt": "2026-12-27T04:28:30.114Z",
   "problems": [
     {
       "frontendId": "7",
@@ -204,6 +204,26 @@
           "path": "LeetCode/1979-find-greatest-common-divisor-of-array/1979-find-greatest-common-divisor-of-array.java",
           "sha": "f1d1d27782597afbe37786e96c7f49f40bec971ba40c712153fe9a48767df9e8",
           "lastSyncedAt": "2026-12-26T14:02:02.636Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3894",
+      "title": "Traffic Signal Color",
+      "slug": "traffic-signal-color",
+      "problemName": "3894-traffic-signal-color",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/traffic-signal-color/",
+      "folderPath": "LeetCode/3894-traffic-signal-color/",
+      "readmePath": "LeetCode/3894-traffic-signal-color/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3894-traffic-signal-color.java",
+          "path": "LeetCode/3894-traffic-signal-color/3894-traffic-signal-color.java",
+          "sha": "0fd781f1a2aa4b35f8f33ebf88250f234a56d2cb94055c71a502a348c4754fca",
+          "lastSyncedAt": "2026-12-27T04:28:30.114Z"
         }
       ]
     }
