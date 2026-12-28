@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-28T16:54:58.340Z",
+  "updatedAt": "2026-12-28T17:41:10.806Z",
   "problems": [
     {
       "frontendId": "67",
@@ -144,6 +144,26 @@
           "path": "LeetCode/0693-binary-number-with-alternating-bits/0693-binary-number-with-alternating-bits.java",
           "sha": "0945be77e5d8f7acedc2aca0fc6f7b3195f0cf065f70071128ab0c3805774557",
           "lastSyncedAt": "2026-12-24T10:52:43.224Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1009",
+      "title": "Complement of Base 10 Integer",
+      "slug": "complement-of-base-10-integer",
+      "problemName": "1009-complement-of-base-10-integer",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/complement-of-base-10-integer/",
+      "folderPath": "LeetCode/1009-complement-of-base-10-integer/",
+      "readmePath": "LeetCode/1009-complement-of-base-10-integer/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1009-complement-of-base-10-integer.java",
+          "path": "LeetCode/1009-complement-of-base-10-integer/1009-complement-of-base-10-integer.java",
+          "sha": "7fc367811b32fc5c8fd89ef4c5616354dcb85c3797d1d2a60f5b1fc8c0042476",
+          "lastSyncedAt": "2026-12-28T17:41:10.806Z"
         }
       ]
     }
