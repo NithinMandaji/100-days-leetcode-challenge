@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-29T12:45:12.180Z",
+  "updatedAt": "2026-12-29T18:00:13.517Z",
   "problems": [
     {
       "frontendId": "67",
@@ -224,6 +224,26 @@
           "path": "LeetCode/1009-complement-of-base-10-integer/1009-complement-of-base-10-integer.java",
           "sha": "7fc367811b32fc5c8fd89ef4c5616354dcb85c3797d1d2a60f5b1fc8c0042476",
           "lastSyncedAt": "2026-12-28T17:41:10.806Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1404",
+      "title": "Number of Steps to Reduce a Number in Binary Representation to One",
+      "slug": "number-of-steps-to-reduce-a-number-in-binary-representation-to-one",
+      "problemName": "1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-steps-to-reduce-a-number-in-binary-representation-to-one/",
+      "folderPath": "LeetCode/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one/",
+      "readmePath": "LeetCode/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one.java",
+          "path": "LeetCode/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one.java",
+          "sha": "e9a600b1f91fa57c0f3f9cb5e1b83c22f8337f62f7fcc8fa82682429f5200308",
+          "lastSyncedAt": "2026-12-29T18:00:13.517Z"
         }
       ]
     }
