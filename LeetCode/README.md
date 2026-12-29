@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 36 | 28 | 8 | 0 |
+| 37 | 29 | 8 | 0 |
 
 ## Activity
 
@@ -28,22 +28,22 @@ Contains topicwise list of solved problems.
 | 2026-12-26 | 4 |
 | 2026-12-27 | 1 |
 | 2026-12-28 | 2 |
-| 2026-12-29 | 2 |
+| 2026-12-29 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 13 | 36% |
-| String | 12 | 33% |
-| Math | 11 | 31% |
-| Bit Manipulation | 10 | 28% |
-| Hash Table | 9 | 25% |
+| Array | 13 | 35% |
+| String | 12 | 32% |
+| Bit Manipulation | 11 | 30% |
+| Math | 11 | 30% |
+| Hash Table | 9 | 24% |
 | Simulation | 4 | 11% |
 | Sorting | 4 | 11% |
 | Recursion | 3 | 8% |
 | Two Pointers | 3 | 8% |
-| Counting | 2 | 6% |
+| Counting | 2 | 5% |
 
 ## Topics
 
@@ -51,7 +51,7 @@ Contains topicwise list of solved problems.
 | --- | ---: |
 | [Array](Topics/array/) | 14 |
 | [Binary Search](Topics/binary-search/) | 1 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 10 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 11 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Counting](Topics/counting/) | 2 |
