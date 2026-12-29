@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-28T17:41:10.806Z",
+  "updatedAt": "2026-12-29T05:24:19.856Z",
   "problems": [
     {
       "frontendId": "67",
@@ -144,6 +144,26 @@
           "path": "LeetCode/0693-binary-number-with-alternating-bits/0693-binary-number-with-alternating-bits.java",
           "sha": "0945be77e5d8f7acedc2aca0fc6f7b3195f0cf065f70071128ab0c3805774557",
           "lastSyncedAt": "2026-12-24T10:52:43.224Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "762",
+      "title": "Prime Number of Set Bits in Binary Representation",
+      "slug": "prime-number-of-set-bits-in-binary-representation",
+      "problemName": "0762-prime-number-of-set-bits-in-binary-representation",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/prime-number-of-set-bits-in-binary-representation/",
+      "folderPath": "LeetCode/0762-prime-number-of-set-bits-in-binary-representation/",
+      "readmePath": "LeetCode/0762-prime-number-of-set-bits-in-binary-representation/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0762-prime-number-of-set-bits-in-binary-representation.java",
+          "path": "LeetCode/0762-prime-number-of-set-bits-in-binary-representation/0762-prime-number-of-set-bits-in-binary-representation.java",
+          "sha": "8b6f2743cd64de9442638ece77e067a7b321e739fbbd12f9abd83dcff3d09597",
+          "lastSyncedAt": "2026-12-29T05:24:19.856Z"
         }
       ]
     },
