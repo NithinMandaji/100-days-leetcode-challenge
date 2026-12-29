@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 37 | 29 | 8 | 0 |
+| 38 | 29 | 9 | 0 |
 
 ## Activity
 
@@ -28,18 +28,18 @@ Contains topicwise list of solved problems.
 | 2026-12-26 | 4 |
 | 2026-12-27 | 1 |
 | 2026-12-28 | 2 |
-| 2026-12-29 | 3 |
+| 2026-12-29 | 4 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 13 | 35% |
-| String | 12 | 32% |
-| Bit Manipulation | 11 | 30% |
-| Math | 11 | 30% |
+| Array | 13 | 34% |
+| String | 13 | 34% |
+| Bit Manipulation | 12 | 32% |
+| Math | 11 | 29% |
 | Hash Table | 9 | 24% |
-| Simulation | 4 | 11% |
+| Simulation | 5 | 13% |
 | Sorting | 4 | 11% |
 | Recursion | 3 | 8% |
 | Two Pointers | 3 | 8% |
@@ -51,7 +51,7 @@ Contains topicwise list of solved problems.
 | --- | ---: |
 | [Array](Topics/array/) | 14 |
 | [Binary Search](Topics/binary-search/) | 1 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 11 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 12 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Counting](Topics/counting/) | 2 |
@@ -73,10 +73,10 @@ Contains topicwise list of solved problems.
 | [Queue](Topics/queue/) | 1 |
 | [Recursion](Topics/recursion/) | 3 |
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
-| [Simulation](Topics/simulation/) | 4 |
+| [Simulation](Topics/simulation/) | 5 |
 | [Sorting](Topics/sorting/) | 4 |
 | [Stack](Topics/stack/) | 1 |
-| [String](Topics/string/) | 11 |
+| [String](Topics/string/) | 12 |
 | [String Matching](Topics/string-matching/) | 2 |
 | [Two Pointers](Topics/two-pointers/) | 3 |
 <!---LeetHub Summary End-->
