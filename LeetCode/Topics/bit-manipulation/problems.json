@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-29T10:04:28.988Z",
+  "updatedAt": "2026-12-29T12:45:12.180Z",
   "problems": [
     {
       "frontendId": "67",
@@ -184,6 +184,26 @@
           "path": "LeetCode/0762-prime-number-of-set-bits-in-binary-representation/0762-prime-number-of-set-bits-in-binary-representation.java",
           "sha": "8b6f2743cd64de9442638ece77e067a7b321e739fbbd12f9abd83dcff3d09597",
           "lastSyncedAt": "2026-12-29T05:24:19.856Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "868",
+      "title": "Binary Gap",
+      "slug": "binary-gap",
+      "problemName": "0868-binary-gap",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-gap/",
+      "folderPath": "LeetCode/0868-binary-gap/",
+      "readmePath": "LeetCode/0868-binary-gap/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0868-binary-gap.java",
+          "path": "LeetCode/0868-binary-gap/0868-binary-gap.java",
+          "sha": "ee7a25ce6f89f1a5f90203b164d7f782df9bbcb3ee02d25453d3632834f10a0d",
+          "lastSyncedAt": "2026-12-29T12:45:12.180Z"
         }
       ]
     },
