@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-29T18:00:13.517Z",
+  "updatedAt": "2026-12-30T10:46:56.619Z",
   "problems": [
     {
       "frontendId": "67",
@@ -224,6 +224,26 @@
           "path": "LeetCode/1903-largest-odd-number-in-string/1903-largest-odd-number-in-string.java",
           "sha": "7db18ff06a147c0a4eefe681b4f6f92380dfc6140c969325155ceb2e304a7ed8",
           "lastSyncedAt": "2026-12-17T19:36:06.740Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2053",
+      "title": "Kth Distinct String in an Array",
+      "slug": "kth-distinct-string-in-an-array",
+      "problemName": "2053-kth-distinct-string-in-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/kth-distinct-string-in-an-array/",
+      "folderPath": "LeetCode/2053-kth-distinct-string-in-an-array/",
+      "readmePath": "LeetCode/2053-kth-distinct-string-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2053-kth-distinct-string-in-an-array.java",
+          "path": "LeetCode/2053-kth-distinct-string-in-an-array/2053-kth-distinct-string-in-an-array.java",
+          "sha": "6fc2d23de304ceef34eae9f4307a77939be2cd9248a2bf2f0e4fbb2010dd55f5",
+          "lastSyncedAt": "2026-12-30T10:46:56.619Z"
         }
       ]
     },
