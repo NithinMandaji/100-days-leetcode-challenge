@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-28T16:54:58.340Z",
+  "updatedAt": "2026-12-30T10:46:56.619Z",
   "problems": [
     {
       "frontendId": "1",
@@ -224,6 +224,26 @@
           "path": "LeetCode/1979-find-greatest-common-divisor-of-array/1979-find-greatest-common-divisor-of-array.java",
           "sha": "f1d1d27782597afbe37786e96c7f49f40bec971ba40c712153fe9a48767df9e8",
           "lastSyncedAt": "2026-12-26T14:02:02.636Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2053",
+      "title": "Kth Distinct String in an Array",
+      "slug": "kth-distinct-string-in-an-array",
+      "problemName": "2053-kth-distinct-string-in-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/kth-distinct-string-in-an-array/",
+      "folderPath": "LeetCode/2053-kth-distinct-string-in-an-array/",
+      "readmePath": "LeetCode/2053-kth-distinct-string-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2053-kth-distinct-string-in-an-array.java",
+          "path": "LeetCode/2053-kth-distinct-string-in-an-array/2053-kth-distinct-string-in-an-array.java",
+          "sha": "6fc2d23de304ceef34eae9f4307a77939be2cd9248a2bf2f0e4fbb2010dd55f5",
+          "lastSyncedAt": "2026-12-30T10:46:56.619Z"
         }
       ]
     },
