@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-30T10:46:56.619Z",
+  "updatedAt": "2026-12-30T13:09:29.308Z",
   "problems": [
     {
       "frontendId": "1",
@@ -24,6 +24,26 @@
           "path": "LeetCode/0001-two-sum/0001-two-sum.java",
           "sha": "ea979cb8efdb3bae08ef799c9393e950de025c5cb74a3abf983a2b970d8845a2",
           "lastSyncedAt": "2026-12-16T15:17:20.093Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "78",
+      "title": "Subsets",
+      "slug": "subsets",
+      "problemName": "0078-subsets",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/subsets/",
+      "folderPath": "LeetCode/0078-subsets/",
+      "readmePath": "LeetCode/0078-subsets/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0078-subsets.java",
+          "path": "LeetCode/0078-subsets/0078-subsets.java",
+          "sha": "d0c07ee6b66952b00eef3afe97855fe4c08c5a11337b929a72bfe03f0f4354dc",
+          "lastSyncedAt": "2026-12-30T13:09:29.308Z"
         }
       ]
     },
