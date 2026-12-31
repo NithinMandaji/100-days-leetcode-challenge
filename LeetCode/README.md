@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 39 | 30 | 9 | 0 |
+| 41 | 32 | 9 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 11 days | 11 days | 15 |
+| 12 days | 12 days | 16 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-16 | 2 |
 | 2026-12-17 | 3 |
 | 2026-12-18 | 3 |
 | 2026-12-20 | 4 |
@@ -28,30 +27,31 @@ Contains topicwise list of solved problems.
 | 2026-12-27 | 1 |
 | 2026-12-28 | 2 |
 | 2026-12-29 | 4 |
-| 2026-12-30 | 1 |
+| 2026-12-30 | 2 |
+| 2026-12-31 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 14 | 36% |
-| String | 14 | 36% |
-| Bit Manipulation | 12 | 31% |
-| Math | 11 | 28% |
-| Hash Table | 10 | 26% |
-| Simulation | 5 | 13% |
+| Array | 14 | 34% |
+| String | 14 | 34% |
+| Bit Manipulation | 13 | 32% |
+| Math | 11 | 27% |
+| Hash Table | 10 | 24% |
+| Simulation | 5 | 12% |
 | Sorting | 4 | 10% |
-| Counting | 3 | 8% |
-| Recursion | 3 | 8% |
-| Two Pointers | 3 | 8% |
+| Counting | 3 | 7% |
+| Recursion | 3 | 7% |
+| Two Pointers | 3 | 7% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 15 |
+| [Array](Topics/array/) | 16 |
 | [Binary Search](Topics/binary-search/) | 1 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 12 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 13 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Counting](Topics/counting/) | 3 |
@@ -60,6 +60,7 @@ Contains topicwise list of solved problems.
 | [Dynamic Programming](Topics/dynamic-programming/) | 1 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
+| [Graph Theory](Topics/graph/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 1 |
 | [Hash Table](Topics/hash-table/) | 11 |
