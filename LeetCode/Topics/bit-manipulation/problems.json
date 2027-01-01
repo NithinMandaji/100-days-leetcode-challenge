@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-30T11:37:29.115Z",
+  "updatedAt": "2027-01-01T04:45:32.142Z",
   "problems": [
     {
       "frontendId": "67",
@@ -244,6 +244,26 @@
           "path": "LeetCode/1009-complement-of-base-10-integer/1009-complement-of-base-10-integer.java",
           "sha": "7fc367811b32fc5c8fd89ef4c5616354dcb85c3797d1d2a60f5b1fc8c0042476",
           "lastSyncedAt": "2026-12-28T17:41:10.806Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1318",
+      "title": "Minimum Flips to Make a OR b Equal to c",
+      "slug": "minimum-flips-to-make-a-or-b-equal-to-c",
+      "problemName": "1318-minimum-flips-to-make-a-or-b-equal-to-c",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-flips-to-make-a-or-b-equal-to-c/",
+      "folderPath": "LeetCode/1318-minimum-flips-to-make-a-or-b-equal-to-c/",
+      "readmePath": "LeetCode/1318-minimum-flips-to-make-a-or-b-equal-to-c/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1318-minimum-flips-to-make-a-or-b-equal-to-c.java",
+          "path": "LeetCode/1318-minimum-flips-to-make-a-or-b-equal-to-c/1318-minimum-flips-to-make-a-or-b-equal-to-c.java",
+          "sha": "5f48a1aa82853a10a233ce9a5f99934603183afafadb449e936e12530876bffc",
+          "lastSyncedAt": "2027-01-01T04:45:32.142Z"
         }
       ]
     },
