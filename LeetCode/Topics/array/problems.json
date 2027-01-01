@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2027-01-01T08:46:50.216Z",
+  "updatedAt": "2027-01-01T09:58:18.591Z",
   "problems": [
     {
       "frontendId": "1",
@@ -164,6 +164,26 @@
           "path": "LeetCode/0611-valid-triangle-number/0611-valid-triangle-number.java",
           "sha": "0b33b31ab78da96f27bf39ebaf43c32c06b7e6d4027346aa49dc3b223bb02a91",
           "lastSyncedAt": "2026-12-24T16:49:39.539Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "898",
+      "title": "Bitwise ORs of Subarrays",
+      "slug": "bitwise-ors-of-subarrays",
+      "problemName": "0898-bitwise-ors-of-subarrays",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/bitwise-ors-of-subarrays/",
+      "folderPath": "LeetCode/0898-bitwise-ors-of-subarrays/",
+      "readmePath": "LeetCode/0898-bitwise-ors-of-subarrays/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0898-bitwise-ors-of-subarrays.java",
+          "path": "LeetCode/0898-bitwise-ors-of-subarrays/0898-bitwise-ors-of-subarrays.java",
+          "sha": "7d0c0db1bc4b1e54b183ee7b2858b318f1ab2233ecc9c508f761dee9bd28f13b",
+          "lastSyncedAt": "2027-01-01T09:58:18.591Z"
         }
       ]
     },
