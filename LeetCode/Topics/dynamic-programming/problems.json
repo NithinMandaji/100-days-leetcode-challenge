@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-18T08:51:47.818Z",
+  "updatedAt": "2027-01-01T09:58:18.591Z",
   "problems": [
     {
       "frontendId": "509",
@@ -24,6 +24,26 @@
           "path": "LeetCode/0509-fibonacci-number/0509-fibonacci-number.java",
           "sha": "09841bfe959d1f36a6b1d346c6ef635e2484897054777fd1ee21047ace51bf8d",
           "lastSyncedAt": "2026-12-18T08:51:47.818Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "898",
+      "title": "Bitwise ORs of Subarrays",
+      "slug": "bitwise-ors-of-subarrays",
+      "problemName": "0898-bitwise-ors-of-subarrays",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/bitwise-ors-of-subarrays/",
+      "folderPath": "LeetCode/0898-bitwise-ors-of-subarrays/",
+      "readmePath": "LeetCode/0898-bitwise-ors-of-subarrays/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0898-bitwise-ors-of-subarrays.java",
+          "path": "LeetCode/0898-bitwise-ors-of-subarrays/0898-bitwise-ors-of-subarrays.java",
+          "sha": "7d0c0db1bc4b1e54b183ee7b2858b318f1ab2233ecc9c508f761dee9bd28f13b",
+          "lastSyncedAt": "2027-01-01T09:58:18.591Z"
         }
       ]
     }
