@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2027-01-01T06:16:51.065Z",
+  "updatedAt": "2027-01-01T08:46:50.216Z",
   "problems": [
     {
       "frontendId": "67",
@@ -324,6 +324,26 @@
           "path": "LeetCode/2595-number-of-even-and-odd-bits/2595-number-of-even-and-odd-bits.java",
           "sha": "ede8c717885cbb04d1cdda9521849e9909d1143365b6a9f8ea1be4904988f836",
           "lastSyncedAt": "2027-01-01T04:55:25.714Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2859",
+      "title": "Sum of Values at Indices With K Set Bits",
+      "slug": "sum-of-values-at-indices-with-k-set-bits",
+      "problemName": "2859-sum-of-values-at-indices-with-k-set-bits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-values-at-indices-with-k-set-bits/",
+      "folderPath": "LeetCode/2859-sum-of-values-at-indices-with-k-set-bits/",
+      "readmePath": "LeetCode/2859-sum-of-values-at-indices-with-k-set-bits/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2859-sum-of-values-at-indices-with-k-set-bits.java",
+          "path": "LeetCode/2859-sum-of-values-at-indices-with-k-set-bits/2859-sum-of-values-at-indices-with-k-set-bits.java",
+          "sha": "abf29fb02c94fb976041b385c760de1fdb8ea3fff4ef621c526531199d7f7460",
+          "lastSyncedAt": "2027-01-01T08:46:50.216Z"
         }
       ]
     },
