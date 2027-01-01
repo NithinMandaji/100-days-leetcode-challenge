@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2027-01-01T04:55:25.714Z",
+  "updatedAt": "2027-01-01T05:35:09.806Z",
   "problems": [
     {
       "frontendId": "67",
@@ -284,6 +284,26 @@
           "path": "LeetCode/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one.java",
           "sha": "e9a600b1f91fa57c0f3f9cb5e1b83c22f8337f62f7fcc8fa82682429f5200308",
           "lastSyncedAt": "2026-12-29T18:00:13.517Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2429",
+      "title": "Minimize XOR",
+      "slug": "minimize-xor",
+      "problemName": "2429-minimize-xor",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimize-xor/",
+      "folderPath": "LeetCode/2429-minimize-xor/",
+      "readmePath": "LeetCode/2429-minimize-xor/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2429-minimize-xor.java",
+          "path": "LeetCode/2429-minimize-xor/2429-minimize-xor.java",
+          "sha": "a3837dfe03c91286ff7869c3a08ce880fecfcfcad340400780690d6b461768e6",
+          "lastSyncedAt": "2027-01-01T05:35:09.806Z"
         }
       ]
     },
