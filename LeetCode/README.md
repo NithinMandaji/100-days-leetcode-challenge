@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 44 | 34 | 10 | 0 |
+| 45 | 34 | 11 | 0 |
 
 ## Activity
 
@@ -28,17 +28,17 @@ Contains topicwise list of solved problems.
 | 2026-12-29 | 4 |
 | 2026-12-30 | 2 |
 | 2026-12-31 | 1 |
-| 2027-01-01 | 3 |
+| 2027-01-01 | 4 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Bit Manipulation | 15 | 34% |
-| Array | 14 | 32% |
-| String | 14 | 32% |
-| Math | 11 | 25% |
-| Hash Table | 10 | 23% |
+| Bit Manipulation | 16 | 36% |
+| Array | 14 | 31% |
+| String | 14 | 31% |
+| Math | 11 | 24% |
+| Hash Table | 10 | 22% |
 | Simulation | 5 | 11% |
 | Sorting | 4 | 9% |
 | Counting | 3 | 7% |
@@ -51,7 +51,7 @@ Contains topicwise list of solved problems.
 | --- | ---: |
 | [Array](Topics/array/) | 16 |
 | [Binary Search](Topics/binary-search/) | 2 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 15 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 16 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Counting](Topics/counting/) | 3 |
@@ -62,7 +62,7 @@ Contains topicwise list of solved problems.
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
 | [Graph Theory](Topics/graph/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
-| [Greedy](Topics/greedy/) | 1 |
+| [Greedy](Topics/greedy/) | 2 |
 | [Hash Table](Topics/hash-table/) | 11 |
 | [Interactive](Topics/interactive/) | 2 |
 | [Math](Topics/math/) | 12 |
