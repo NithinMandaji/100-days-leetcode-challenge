@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2027-01-01T04:45:32.142Z",
+  "updatedAt": "2027-01-01T04:55:25.714Z",
   "problems": [
     {
       "frontendId": "67",
@@ -284,6 +284,26 @@
           "path": "LeetCode/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one.java",
           "sha": "e9a600b1f91fa57c0f3f9cb5e1b83c22f8337f62f7fcc8fa82682429f5200308",
           "lastSyncedAt": "2026-12-29T18:00:13.517Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2595",
+      "title": "Number of Even and Odd Bits",
+      "slug": "number-of-even-and-odd-bits",
+      "problemName": "2595-number-of-even-and-odd-bits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-even-and-odd-bits/",
+      "folderPath": "LeetCode/2595-number-of-even-and-odd-bits/",
+      "readmePath": "LeetCode/2595-number-of-even-and-odd-bits/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2595-number-of-even-and-odd-bits.java",
+          "path": "LeetCode/2595-number-of-even-and-odd-bits/2595-number-of-even-and-odd-bits.java",
+          "sha": "ede8c717885cbb04d1cdda9521849e9909d1143365b6a9f8ea1be4904988f836",
+          "lastSyncedAt": "2027-01-01T04:55:25.714Z"
         }
       ]
     }
