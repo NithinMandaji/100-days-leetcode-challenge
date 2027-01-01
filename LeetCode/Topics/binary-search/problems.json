@@ -5,8 +5,28 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-21T13:49:37.118Z",
+  "updatedAt": "2027-01-01T04:28:37.183Z",
   "problems": [
+    {
+      "frontendId": "278",
+      "title": "First Bad Version",
+      "slug": "first-bad-version",
+      "problemName": "0278-first-bad-version",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/first-bad-version/",
+      "folderPath": "LeetCode/0278-first-bad-version/",
+      "readmePath": "LeetCode/0278-first-bad-version/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0278-first-bad-version.java",
+          "path": "LeetCode/0278-first-bad-version/0278-first-bad-version.java",
+          "sha": "066b718bfcdcfbc7d4557880ead6ead3030934e440c8609374c7c3d30680404f",
+          "lastSyncedAt": "2027-01-01T04:28:37.183Z"
+        }
+      ]
+    },
     {
       "frontendId": "374",
       "title": "Guess Number Higher or Lower",
