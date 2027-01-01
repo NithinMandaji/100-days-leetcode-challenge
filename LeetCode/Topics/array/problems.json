@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2027-01-01T06:16:51.065Z",
+  "updatedAt": "2027-01-01T08:46:50.216Z",
   "problems": [
     {
       "frontendId": "1",
@@ -304,6 +304,26 @@
           "path": "LeetCode/2149-rearrange-array-elements-by-sign/2149-rearrange-array-elements-by-sign.java",
           "sha": "c7e9edd71bf5a0e79dde3f2ed3515bdd907d0c41b811eb5302b1eb29415c3707",
           "lastSyncedAt": "2026-12-18T10:13:31.956Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2859",
+      "title": "Sum of Values at Indices With K Set Bits",
+      "slug": "sum-of-values-at-indices-with-k-set-bits",
+      "problemName": "2859-sum-of-values-at-indices-with-k-set-bits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-values-at-indices-with-k-set-bits/",
+      "folderPath": "LeetCode/2859-sum-of-values-at-indices-with-k-set-bits/",
+      "readmePath": "LeetCode/2859-sum-of-values-at-indices-with-k-set-bits/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2859-sum-of-values-at-indices-with-k-set-bits.java",
+          "path": "LeetCode/2859-sum-of-values-at-indices-with-k-set-bits/2859-sum-of-values-at-indices-with-k-set-bits.java",
+          "sha": "abf29fb02c94fb976041b385c760de1fdb8ea3fff4ef621c526531199d7f7460",
+          "lastSyncedAt": "2027-01-01T08:46:50.216Z"
         }
       ]
     },
