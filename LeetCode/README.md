@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 47 | 36 | 11 | 0 |
+| 48 | 36 | 12 | 0 |
 
 ## Activity
 
@@ -28,19 +28,19 @@ Contains topicwise list of solved problems.
 | 2026-12-29 | 4 |
 | 2026-12-30 | 2 |
 | 2026-12-31 | 1 |
-| 2027-01-01 | 6 |
+| 2027-01-01 | 7 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Bit Manipulation | 18 | 38% |
-| Array | 16 | 34% |
-| String | 14 | 30% |
+| Bit Manipulation | 19 | 40% |
+| Array | 17 | 35% |
+| String | 14 | 29% |
 | Math | 11 | 23% |
 | Hash Table | 10 | 21% |
-| Simulation | 5 | 11% |
-| Sorting | 4 | 9% |
+| Simulation | 5 | 10% |
+| Sorting | 4 | 8% |
 | Counting | 3 | 6% |
 | Recursion | 3 | 6% |
 | Two Pointers | 3 | 6% |
@@ -49,15 +49,15 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 18 |
+| [Array](Topics/array/) | 19 |
 | [Binary Search](Topics/binary-search/) | 2 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 18 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 19 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Counting](Topics/counting/) | 3 |
 | [Counting Sort](Topics/counting-sort/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 1 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 2 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
 | [Graph Theory](Topics/graph/) | 1 |
