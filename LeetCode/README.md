@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 42 | 33 | 9 | 0 |
+| 43 | 33 | 10 | 0 |
 
 ## Activity
 
@@ -28,19 +28,19 @@ Contains topicwise list of solved problems.
 | 2026-12-29 | 4 |
 | 2026-12-30 | 2 |
 | 2026-12-31 | 1 |
-| 2027-01-01 | 1 |
+| 2027-01-01 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 14 | 33% |
+| Bit Manipulation | 14 | 33% |
 | String | 14 | 33% |
-| Bit Manipulation | 13 | 31% |
 | Math | 11 | 26% |
-| Hash Table | 10 | 24% |
+| Hash Table | 10 | 23% |
 | Simulation | 5 | 12% |
-| Sorting | 4 | 10% |
+| Sorting | 4 | 9% |
 | Counting | 3 | 7% |
 | Recursion | 3 | 7% |
 | Two Pointers | 3 | 7% |
@@ -51,7 +51,7 @@ Contains topicwise list of solved problems.
 | --- | ---: |
 | [Array](Topics/array/) | 16 |
 | [Binary Search](Topics/binary-search/) | 2 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 13 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 14 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Counting](Topics/counting/) | 3 |
