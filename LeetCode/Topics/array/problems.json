@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-30T13:09:29.308Z",
+  "updatedAt": "2027-01-01T06:16:51.065Z",
   "problems": [
     {
       "frontendId": "1",
@@ -304,6 +304,26 @@
           "path": "LeetCode/2149-rearrange-array-elements-by-sign/2149-rearrange-array-elements-by-sign.java",
           "sha": "c7e9edd71bf5a0e79dde3f2ed3515bdd907d0c41b811eb5302b1eb29415c3707",
           "lastSyncedAt": "2026-12-18T10:13:31.956Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2917",
+      "title": "Find the K-or of an Array",
+      "slug": "find-the-k-or-of-an-array",
+      "problemName": "2917-find-the-k-or-of-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-k-or-of-an-array/",
+      "folderPath": "LeetCode/2917-find-the-k-or-of-an-array/",
+      "readmePath": "LeetCode/2917-find-the-k-or-of-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2917-find-the-k-or-of-an-array.java",
+          "path": "LeetCode/2917-find-the-k-or-of-an-array/2917-find-the-k-or-of-an-array.java",
+          "sha": "dc98efb2fa2ad6c78f908e053ad0d8972ec400350d33a3a08d4c02e6a70d154f",
+          "lastSyncedAt": "2027-01-01T06:16:51.065Z"
         }
       ]
     },
