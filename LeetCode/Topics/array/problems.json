@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2027-01-02T06:22:56.749Z",
+  "updatedAt": "2027-01-02T06:44:41.507Z",
   "problems": [
     {
       "frontendId": "1",
@@ -64,6 +64,26 @@
           "path": "LeetCode/0118-pascals-triangle/0118-pascals-triangle.java",
           "sha": "681973b6e5cc20ca5bc3316a1186d4d268436f2935da3638266ceb8bfdc2d868",
           "lastSyncedAt": "2027-01-02T06:22:56.749Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "119",
+      "title": "Pascal's Triangle II",
+      "slug": "pascals-triangle-ii",
+      "problemName": "0119-pascals-triangle-ii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/pascals-triangle-ii/",
+      "folderPath": "LeetCode/0119-pascals-triangle-ii/",
+      "readmePath": "LeetCode/0119-pascals-triangle-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0119-pascals-triangle-ii.java",
+          "path": "LeetCode/0119-pascals-triangle-ii/0119-pascals-triangle-ii.java",
+          "sha": "4e1f53b488df8b3713eca7710786f8b6c7cf4fd0e5a40c3c71807da2822eca43",
+          "lastSyncedAt": "2027-01-02T06:44:41.507Z"
         }
       ]
     },
